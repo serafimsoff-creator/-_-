@@ -180,8 +180,6 @@ static VOID pr_status(EFI_STATUS s) { Print(L"(0x%x)", (UINTN)s); }
 /* ------------------------------------------------------------------
  * Глобальное состояние
  * ------------------------------------------------------------------ */
-static EFI_SYSTEM_TABLE  *gST;
-static EFI_BOOT_SERVICES *gBS;
 static EFI_HANDLE         gImage;
 
 #define MAXVOL 32
